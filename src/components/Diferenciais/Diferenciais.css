@@ -1,0 +1,97 @@
+.diferenciais {
+  padding: 70px 8%;
+  background: #f8fafc;
+}
+
+.diferenciais-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+/* =========================
+   TÍTULO
+========================= */
+
+.diferenciais h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  line-height: 1.2;
+  margin: 0 0 40px;
+  color: #005DAA;
+}
+/* =========================
+   GRID
+========================= */
+
+.diferenciais-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+/* =========================
+   CARD
+========================= */
+
+.diferencial-card {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: #ffffff;
+  border-radius: 20px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.4;
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.05);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.diferencial-card:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.08);
+}
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1000px) {
+
+  .diferenciais {
+    padding: 65px 6%;
+  }
+
+  .diferenciais-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+  .diferenciais {
+    padding: 60px 24px;
+  }
+
+  .diferenciais h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+
+  .diferenciais-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .diferencial-card {
+    min-height: 70px;
+    font-size: 1rem;
+  }
+}

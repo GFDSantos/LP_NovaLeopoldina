@@ -1,0 +1,157 @@
+/* ===========================
+   FORMULÁRIOS - BASE
+=========================== */
+.formulario-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.70);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow-y: auto;
+  padding: 80px 20px 30px;
+  z-index: 99999;
+}
+/* ===========================
+   CONTAINER
+=========================== */
+
+.formulario-container {
+  width: 430px;
+  max-width: 95%;
+  background-color: #ffffff;
+  border-radius: 22px;
+  padding: 32px;
+  box-shadow:
+    0 25px 60px rgba(0, 92, 169, 0.18);
+
+  position: relative;
+}
+/* ===========================
+   TÍTULO
+=========================== */
+
+.formulario-container h2 {
+  color: #005CA9;
+  font-size: 2rem;
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+/* ===========================
+   TEXTO
+=========================== */
+.formulario-container p {
+  color: #666666;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+/* ===========================
+   CAMPOS
+=========================== */
+
+.formulario-container input,
+.formulario-container select,
+.formulario-container textarea {
+  width: 100%;
+  padding: 18px;
+  margin-bottom: 18px;
+  border-radius: 14px;
+  border: 1px solid #d7d7d7;
+  background-color: #ffffff;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+/* ===========================
+   FOCO
+=========================== */
+.formulario-container input:focus,
+.formulario-container select:focus,
+.formulario-container textarea:focus {
+  border-color: #005CA9;
+  box-shadow:
+    0 0 0 4px rgba(0, 92, 169, 0.15);
+}
+/* ===========================
+   BOTÃO VOLTAR
+=========================== */
+.voltar-btn {
+  background: none;
+  border: none;
+  color: #005CA9;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 22px;
+  padding: 0;
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+.voltar-btn:hover {
+  color: #004A87;
+  transform: translateX(-3px);
+}
+/* ===========================
+   BOTÃO ENVIAR
+=========================== */
+.enviar-btn {
+  width: 100%;
+  padding: 16px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 14px;
+  background-color: #005CA9;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+/* ===========================
+   HOVER
+=========================== */
+
+.enviar-btn:hover:not(:disabled) {
+  background-color: #004A87;
+  transform: scale(1.02);
+}
+/* ===========================
+   BOTÃO DESABILITADO
+=========================== */
+
+.enviar-btn:disabled {
+  background-color: #005CA9;
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+/* ===========================
+   RESPONSIVO
+=========================== */
+
+@media (max-width: 768px) {
+
+  .formulario-overlay {
+    padding: 90px 15px 30px;
+  }
+
+  .formulario-container {
+    width: 100%;
+
+    padding: 28px 22px;
+  }
+
+  .formulario-container h2 {
+    font-size: 1.8rem;
+  }
+
+}

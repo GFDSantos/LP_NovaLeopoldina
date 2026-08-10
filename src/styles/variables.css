@@ -1,0 +1,30 @@
+:root {
+  /* Cores */
+  --primary-color: #0b1633;
+  --secondary-color: #25d366;
+  --accent-color: #1ebe5d;
+
+  --text-color: #222222;
+  --text-light: #ffffff;
+
+  --background-color: #ffffff;
+  --surface-color: #f5f5f5;
+
+  /* Tipografia */
+  --font-primary: Arial, Helvetica, sans-serif;
+
+  /* Layout */
+  --container-width: 1200px;
+  --section-padding: 80px;
+
+  /* Bordas */
+  --border-radius-sm: 8px;
+  --border-radius-md: 16px;
+  --border-radius-lg: 24px;
+  --border-radius-pill: 50px;
+
+  /* Sombras */
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.16);
+}

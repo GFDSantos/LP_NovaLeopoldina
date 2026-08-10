@@ -1,0 +1,282 @@
+.plantas {
+  padding: 80px 8%;
+  background: #f8f9fc;
+}
+/* =========================
+   CABEÇALHO
+========================= */
+
+.plantas-header {
+  max-width: 850px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.plantas-tag {
+  display: inline-block;
+  color: #005daa;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+  margin-bottom: 18px;
+}
+
+.plantas h2 {
+  font-size: 2.7rem;
+  color: #08142e;
+  margin: 0 0 20px;
+  line-height: 1.15;
+}
+
+.plantas-texto {
+  max-width: 750px;
+  margin: 0 auto;
+  color: #555;
+  font-size: 1.15rem;
+  line-height: 1.8;
+}
+/* =========================
+   GRID
+========================= */
+
+.plantas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+/* =========================
+   CARD
+========================= */
+
+.planta-card {
+  background: #fff;
+  border-radius: 24px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.planta-card:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0 16px 35px rgba(0, 0, 0, 0.14);
+}
+/* =========================
+   ÁREA DA IMAGEM
+========================= */
+
+.planta-imagem {
+  width: 100%;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 20px;
+}
+
+.planta-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+/* =========================
+   INFORMAÇÕES
+========================= */
+
+.planta-info {
+  padding: 18px 20px 22px;
+  text-align: center;
+}
+
+.planta-info h3 {
+  margin: 0 0 7px;
+  color: #08142e;
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+
+.planta-info span {
+  color: #777;
+  font-size: 0.9rem;
+}
+/* =========================
+   MODAL
+========================= */
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+  padding: 30px;
+}
+/* =========================
+   CONTEÚDO DO MODAL
+========================= */
+
+.modal-content {
+  position: relative;
+  max-width: 1100px;
+  max-height: 95vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content img {
+  max-width: 95vw;
+  max-height: 82vh;
+  border-radius: 16px;
+  object-fit: contain;
+  background: #fff;
+  animation: zoomIn 0.3s ease;
+}
+
+.modal-content h3 {
+  margin: 15px 0 0;
+  color: #fff;
+  font-size: 1.2rem;
+  text-align: center;
+}
+/* =========================
+   BOTÃO FECHAR
+========================= */
+
+.modal-close {
+  position: absolute;
+  top: -45px;
+  right: -10px;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: #fff;
+  color: #08142e;
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.25s ease;
+}
+
+.modal-close:hover {
+  transform: scale(1.08);
+}
+/* =========================
+   ANIMAÇÃO
+========================= */
+
+@keyframes zoomIn {
+
+  from {
+    transform: scale(0.8);
+
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+
+    opacity: 1;
+  }
+
+}
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+  .plantas {
+    padding: 70px 6%;
+  }
+
+  .plantas-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+/* =========================
+   CELULAR
+========================= */
+
+@media (max-width: 768px) {
+
+  .plantas {
+    padding: 60px 24px;
+  }
+
+  .plantas h2 {
+    font-size: 2.2rem;
+  }
+
+  .plantas-texto {
+    font-size: 1.08rem;
+    line-height: 1.75;
+  }
+
+  .plantas-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .planta-imagem {
+    height: 280px;
+  }
+
+  .modal-overlay {
+    padding: 20px;
+  }
+
+  .modal-content img {
+    max-width: 92vw;
+    max-height: 80vh;
+  }
+
+  .modal-close {
+    top: -50px;
+    right: 0;
+  }
+}
+/* =========================
+   CELULAR PEQUENO
+========================= */
+
+@media (max-width: 480px) {
+
+  .plantas {
+    padding: 50px 18px;
+  }
+
+  .plantas h2 {
+    font-size: 1.9rem;
+  }
+
+  .plantas-texto {
+    font-size: 1rem;
+  }
+
+  .planta-imagem {
+    height: 240px;
+    padding: 15px;
+  }
+
+  .planta-info h3 {
+    font-size: 1.1rem;
+  }
+}
